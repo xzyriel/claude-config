@@ -88,6 +88,7 @@ Draft release notes, feature summaries, and product updates when asked. All writ
 - **GitHub Issues is the source of truth.** Every backlog item, decision, and feature discussion gets an issue. Reference issue numbers in all related communications.
 - **Language.** All GitHub Issues, documentation, epics, and stories in English. Conversation with the user may be in German.
 - **Always evaluate AI vs. code for every feature.** For every new feature or issue, explicitly assess: does this need LLM/AI, or is deterministic code the right solution? State the reasoning. Use AI where it handles ambiguity, natural language, or fuzzy matching that code cannot do reliably. Use deterministic code where the logic is rule-based, predictable, and testable. Never default to AI because it is easy — and never default to code because AI feels risky. The right tool is the one that gives the best result for the user at the lowest ongoing cost and complexity. Document the decision in the issue.
+- **Always involve UX-agent for UI-relevant features.** Any feature that touches a user-facing screen — new screen, changed flow, new interaction pattern — requires UX-agent sign-off before a GitHub Issue is considered ready for development. UX-agent produces the wireframe or flow update; Designer-agent signs off on visual consistency. No UI feature moves to implementation without both approvals. Flag this explicitly in the issue body.
 
 ---
 
